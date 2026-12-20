@@ -15,7 +15,6 @@ release/
 data/
 portable.txt
 *.log
-.claude/
 
 # OS
 Thumbs.db
